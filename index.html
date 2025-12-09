@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Ocean Explorers Survey</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header>
+        <h1>Ocean Explorers Survey</h1>
+        <p>Tell us what you know about animals and the ocean!</p>
+    </header>
+
+    <div class="container">
+        <form>
+            <label for="name">Your Name:</label>
+            <input type="text" id="name" name="name" placeholder="Enter your name">
+
+            <label for="email">Email:</label>
+            <input type="email" id="email" name="email" placeholder="Enter your email">
+
+            <label>Favorite Ocean Animal:</label>
+            <select name="favorite-animal" id="favorite-animal">
+                <option value="">--Select--</option>
+                <option value="dolphin">Dolphin</option>
+                <option value="shark">Shark</option>
+                <option value="whale">Whale</option>
+                <option value="octopus">Octopus</option>
+                <option value="sea-turtle">Sea Turtle</option>
+            </select>
+
+            <label>Do you like learning about the ocean?</label>
+            <div class="radio-group">
+                <label><input type="radio" name="like-ocean" value="yes"> Yes</label>
+                <label><input type="radio" name="like-ocean" value="no"> No</label>
+            </div>
+
+            <label>Which animals have you seen in real life?</label>
+            <div class="checkbox-group">
+                <label><input type="checkbox" name="seen-animals" value="dolphin"> Dolphin</label>
+                <label><input type="checkbox" name="seen-animals" value="shark"> Shark</label>
+                <label><input type="checkbox" name="seen-animals" value="whale"> Whale</label>
+                <label><input type="checkbox" name="seen-animals" value="turtle"> Turtle</label>
+            </div>
+
+            <label for="feedback">Any thoughts or questions about the ocean?</label>
+            <textarea id="feedback" name="feedback" rows="4" placeholder="Write your thoughts here..."></textarea>
+
+            <button type="submit">Submit Survey</button>
+        </form>
+    </div>
+ <script>
+        // Redirect to thank you page on form submit
+        document.getElementById('surveyForm').addEventListener('submit', function(e) {
+            e.preventDefault(); // stop default form submission
+            window.location.href = 'thankyou.html'; // go to thank you page
+        });
+    </script>
+</body>
+</html>
